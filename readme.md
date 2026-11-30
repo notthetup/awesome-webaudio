@@ -128,6 +128,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [FretMaster Studio](https://github.com/srain0626/fretmaster-studio) - Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.
 - [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
 - [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
+- [Webcam Synth](https://webcamsynth.com/) - Free browser synth you play with hand gestures in front of a webcam, built on Web Audio nodes with no audio library. Hand tracking runs locally; touch and mouse work too.
 
 ## Resources
 

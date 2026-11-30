@@ -126,6 +126,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Stackapella](https://stackapella.com/) [Github](https://github.com/Stackapella/stackapella) - Learn harmony one part at a time and stack your own voice into a cappella arrangements, with live pitch detection in the browser. Also 17 free browser tools such as a tuner, drone and pitch pipe.
 - [Friendship Mixtape](https://friendship-mixtape.vercel.app/) [Github](https://github.com/Maryam593/friendship-mixtape) - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.
 - [FretMaster Studio](https://github.com/srain0626/fretmaster-studio) - Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.
+- [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
 
 ## Resources
 

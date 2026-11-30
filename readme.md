@@ -62,6 +62,8 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [tuning-fork](https://github.com/v-rusu/tuning-fork) - A configurable client-side JavaScript library for guitar tuning with real-time pitch detection.
 - [eko-web](https://github.com/reactivepixels/eko-web) - Web Audio playback engine for music players with gapless playback, crossfade, loudness normalization and React and Vue bindings.
 - [Bardkit](https://github.com/darkdarkcocoa/bardkit) - A sample-free plucked-string instrument for multiplayer games, with a four-voice pool and per-listener distance gain.
+- [realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer) - BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.
+- [DoomFire for wavesurfer.js](https://wavesurfer-doomfire.ebaker.me.uk/) - A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.
 
 ### Utilities
 
@@ -118,6 +120,14 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Klaviero](https://klaviero.com/) - Falling-notes piano game for MIDI keyboards, built on Web MIDI and Web Audio (Tone.js), with in-browser audio to MIDI.
 - [psoup noise machine](https://psoup.art/machine/?utm_source=awesomewebaudio) - Free generative noise machine in the browser: brown, pink and white noise computed live with the Web Audio API, tuned by the moon and the day's earthquakes.
 - [seance](https://hexenwerkzeug.com/tools/seance) - Sample workbench on the Web Audio API: spectrogram, drum stem separation, hit-based slicing and BS.1770-4 loudness, all in the browser.
+- [Toaster](https://toaster.locust.lol) [Github](https://github.com/StopBanning/toaster) - Listens to whatever's playing and writes it out as live Strudel code (kick, hats, bass, chords) with audio-reactive visuals behind it, all in the browser. Also on Windows and macOS.
+- [AudioLens](https://github.com/SimZhou/vscode-audiolens) - VS Code audio viewer with Web Audio playback, per-channel waveforms, spectrograms, and selection analysis.
+- [Tonecap](https://stanczykwyatt.github.io/tonecap/) [Github](https://github.com/stanczykwyatt/tonecap) - Mechanical keyboard sound designer that synthesizes every sound in Web Audio, with no recordings: presets, A/B comparison, WAV export and shareable links.
+- [Stackapella](https://stackapella.com/) [Github](https://github.com/Stackapella/stackapella) - Learn harmony one part at a time and stack your own voice into a cappella arrangements, with live pitch detection in the browser. Also 17 free browser tools such as a tuner, drone and pitch pipe.
+- [Friendship Mixtape](https://friendship-mixtape.vercel.app/) [Github](https://github.com/Maryam593/friendship-mixtape) - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.
+- [FretMaster Studio](https://github.com/srain0626/fretmaster-studio) - Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.
+- [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
+- [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
 - [Frettle](https://frettle.gruvw.com) [Github](https://github.com/gruvw/frettle) - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
 
 ## Resources
@@ -133,6 +143,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Browser Noise: Web Audio Tutorials](https://www.youtube.com/playlist?list=PLLgJJsrdwhPywJe2TmMzYNKHdIZ3PASbr) - Playlist of video tutorials by Dan Tramte, hosted on the Audio Programmer YouTube channel.
 - [audio-katas](https://github.com/survivejs/audio-katas) - A collection of self-guided katas during which you will build a DAW of your own while getting exposed to the key Web Audio APIs.
 - [Music Theory for Programmers](https://runjs.app/blog/music-theory-for-programmers) - Music theory derived from scratch in JavaScript, with runnable Web Audio examples.
+- [endless-loop-music](https://github.com/JonasJoe233/endless-loop-music) - How Balatro keeps a short loop from sounding like a loop, rebuilt in Web Audio from the game's source, with a pointer pitch-bend demo and a zero-dependency module. [Live demo](https://jonasjoe233.github.io/endless-loop-music/demos/balatro.html).
 
 ### Books
 

@@ -124,6 +124,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) - VS Code audio viewer with Web Audio playback, per-channel waveforms, spectrograms, and selection analysis.
 - [Tonecap](https://stanczykwyatt.github.io/tonecap/) [Github](https://github.com/stanczykwyatt/tonecap) - Mechanical keyboard sound designer that synthesizes every sound in Web Audio, with no recordings: presets, A/B comparison, WAV export and shareable links.
 - [Stackapella](https://stackapella.com/) [Github](https://github.com/Stackapella/stackapella) - Learn harmony one part at a time and stack your own voice into a cappella arrangements, with live pitch detection in the browser. Also 17 free browser tools such as a tuner, drone and pitch pipe.
+- [Friendship Mixtape](https://friendship-mixtape.vercel.app/) [Github](https://github.com/Maryam593/friendship-mixtape) - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.
 
 ## Resources
 

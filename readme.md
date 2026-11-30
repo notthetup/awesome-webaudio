@@ -121,6 +121,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [seance](https://hexenwerkzeug.com/tools/seance) - Sample workbench on the Web Audio API: spectrogram, drum stem separation, hit-based slicing and BS.1770-4 loudness, all in the browser.
 - [Toaster](https://toaster.locust.lol) [Github](https://github.com/StopBanning/toaster) - Listens to whatever's playing and writes it out as live Strudel code (kick, hats, bass, chords) with audio-reactive visuals behind it, all in the browser. Also on Windows and macOS.
 - [AudioLens](https://github.com/SimZhou/vscode-audiolens) - VS Code audio viewer with Web Audio playback, per-channel waveforms, spectrograms, and selection analysis.
+- [Tonecap](https://stanczykwyatt.github.io/tonecap/) [Github](https://github.com/stanczykwyatt/tonecap) - Mechanical keyboard sound designer that synthesizes every sound in Web Audio, with no recordings: presets, A/B comparison, WAV export and shareable links.
 
 ## Resources
 

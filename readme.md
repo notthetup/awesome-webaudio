@@ -63,6 +63,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [eko-web](https://github.com/reactivepixels/eko-web) - Web Audio playback engine for music players with gapless playback, crossfade, loudness normalization and React and Vue bindings.
 - [Bardkit](https://github.com/darkdarkcocoa/bardkit) - A sample-free plucked-string instrument for multiplayer games, with a four-voice pool and per-listener distance gain.
 - [realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer) - BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.
+- [DoomFire for wavesurfer.js](https://wavesurfer-doomfire.ebaker.me.uk/) - A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.
 
 ### Utilities
 

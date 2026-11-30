@@ -129,6 +129,8 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
 - [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
 
+- [NOODLERACK](https://noodlerack.com/) - Free browser modular synthesizer with patch cables, sequencers, effects, factory patches, and a synthesis field manual. Uses Web Audio, AudioWorklet, and WebAssembly sound engines.
+
 ## Resources
 
 ### Tutorials

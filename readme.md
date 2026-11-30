@@ -127,6 +127,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Friendship Mixtape](https://friendship-mixtape.vercel.app/) [Github](https://github.com/Maryam593/friendship-mixtape) - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.
 - [FretMaster Studio](https://github.com/srain0626/fretmaster-studio) - Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.
 - [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
+- [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
 
 ## Resources
 

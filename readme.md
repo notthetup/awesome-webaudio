@@ -129,6 +129,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
 - [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
 - [Frettle](https://frettle.gruvw.com) [Github](https://github.com/gruvw/frettle) - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
+- [SoundTestHQ](https://soundtesthq.com/) [GitHub](https://github.com/sunrain113/webaudio-diagnostics-snippets) - Free, ad-free suite of 11 browser-native Web Audio API diagnostics (discrete 5.1/7.1 ChannelMerger with 3D HRTF fallback, sample-accurate A/V lip-sync metronome, zero-upload local WAV/MP3/FLAC clipping & FFT inspector, and 20 Hz–20 kHz tone/bass tools).
 
 ## Resources
 

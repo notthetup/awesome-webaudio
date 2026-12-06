@@ -78,6 +78,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [JZZ](https://github.com/jazz-soft/JZZ) - MIDI library for Node.js and all major browsers.
 - [JZZ-midi-Gear](https://github.com/jazz-soft/JZZ-midi-Gear) - Retrieve your MIDI device model and manufacturer.
 - [WEBMIDI.js](https://webmidijs.org/) - The Web MIDI API made easy.
+- [Audio to MIDI Converter — in-browser](https://audiotomidiconverter.com) - converts MP3/WAV/OGG/M4A/FLAC to Standard MIDI files entirely in the browser (no upload); every figure on the site is a real run of the shipped DSP.midiOf + midi.js engine, with the reproducible result table in the [benchmark repository](https://github.com/edgartjkindle/audio-to-midi-benchmark).
 
 ### Apps
 

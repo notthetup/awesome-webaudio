@@ -64,6 +64,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Bardkit](https://github.com/darkdarkcocoa/bardkit) - A sample-free plucked-string instrument for multiplayer games, with a four-voice pool and per-listener distance gain.
 - [realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer) - BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.
 - [DoomFire for wavesurfer.js](https://wavesurfer-doomfire.ebaker.me.uk/) - A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.
+- [PCM Recorder Worklet](https://github.com/kinverylong-ai/pcm-recorder-worklet) - Browser AudioWorkletProcessor downsampling 48 kHz Float32 mic input to 16 kHz Int16 PCM frames with zero-copy transfer and an RMS barge-in gate.
 
 ### Utilities
 

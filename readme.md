@@ -129,6 +129,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Guitaroke](https://guitaroke.app/) - Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.
 - [Sound × AI](https://sound-x-ai.vercel.app) [Github](https://github.com/TangeniI/sound-x-ai) - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.
 - [Frettle](https://frettle.gruvw.com) [Github](https://github.com/gruvw/frettle) - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
+- [Offbeat Aliens](https://www.blackravenai.com/apps/circuit-quest/warm-ups/offbeat-aliens.html) [GitHub](https://github.com/blackravenai/blackravenai.github.io/blob/4dec849eb7c188264ba3e4d1b25e4b3282805a3e/apps/circuit-quest/warm-ups/offbeat-aliens.html) - Rhythm ear training. Spot the early note in three synthesized phrases, compare onset times on a chart, or export the round as a WAV.
 
 ## Resources
 

@@ -64,6 +64,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Bardkit](https://github.com/darkdarkcocoa/bardkit) - A sample-free plucked-string instrument for multiplayer games, with a four-voice pool and per-listener distance gain.
 - [realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer) - BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.
 - [DoomFire for wavesurfer.js](https://wavesurfer-doomfire.ebaker.me.uk/) - A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.
+- [web-audio-gameshow-sfx](https://github.com/buzzerdeck/web-audio-gameshow-sfx) - Zero-dependency procedural Web Audio API synthesizer for live quiz, classroom buzzer, and trivia studio sound effects (no external MP3/WAV files, MIT).
 
 ### Utilities
 

@@ -64,7 +64,7 @@ Please raise a [Pull-Request](https://github.com/notthetup/awesome-webaudio/pull
 - [Bardkit](https://github.com/darkdarkcocoa/bardkit) - A sample-free plucked-string instrument for multiplayer games, with a four-voice pool and per-listener distance gain.
 - [realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer) - BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.
 - [DoomFire for wavesurfer.js](https://wavesurfer-doomfire.ebaker.me.uk/) - A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.
-
+- [metronome-core](https://github.com/jnicolasgomez/metronome-core) - Framework-agnostic Web Audio metronome with lookahead scheduling, configurable time signatures and accents, and an optional Vue 3 composable.
 ### Utilities
 
 - [Audion](https://github.com/google/audion) - Chrome extension that adds a Web Audio panel to Developer Tools.
